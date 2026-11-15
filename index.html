@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grzegorz Milcarz Dutkiewicz | Technology and AI leader, Copenhagen</title>
+<meta name="description" content="Associate Technical Director in Copenhagen. I take AI from prototype to production and keep large digital programmes on time.">
+<meta property="og:title" content="Grzegorz Milcarz Dutkiewicz">
+<meta property="og:description" content="Technology leader who takes AI from prototype to production.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23000'/><text x='50' y='70' font-size='62' font-family='Arial' font-weight='700' text-anchor='middle' fill='%232BFF88'>G</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #0c0f0d;
+  --line: #1c221e;
+  --text: #eef2ef;
+  --muted: #98a39c;
+  --green: #2bff88;
+  --green-dim: rgba(43, 255, 136, 0.12);
+  --display: "Bricolage Grotesque", "Arial Narrow", Arial, sans-serif;
+  --body: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+*, *::before, *::after { box-sizing: inherit; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+::selection { background: var(--green); color: #000; }
+a { color: inherit; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; border-radius: 4px; }
+
+/* cursor glow, follows the pointer on desktop */
+.glow {
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(560px circle at var(--mx, 50%) var(--my, 20%), rgba(43, 255, 136, 0.09), transparent 70%);
+}
+
+.shell {
+  position: relative; z-index: 1;
+  max-width: 76rem; margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ---------- sidebar ---------- */
+.side { padding: 3.5rem 0 1rem; }
+.side h1 {
+  font-family: var(--display);
+  font-weight: 800;
+  font-size: clamp(2.9rem, 11vw, 4.4rem);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+.side h1 span { display: block; }
+.side h1 .last { color: var(--green); }
+.role {
+  font-family: var(--display);
+  font-weight: 500;
+  font-size: 1.25rem;
+  margin: 1.4rem 0 0.6rem;
+}
+.pitch { color: var(--muted); max-width: 24rem; margin: 0; }
+
+.nav { display: none; }
+.nav ul { list-style: none; margin: 3.5rem 0 0; padding: 0; }
+.nav a {
+  display: flex; align-items: center; gap: 0.9rem;
+  padding: 0.45rem 0;
+  color: var(--muted); text-decoration: none;
+  font-weight: 500; font-size: 0.95rem;
+  transition: color 0.15s;
+}
+.nav a::before {
+  content: ""; height: 2px; width: 1.6rem; background: var(--line);
+  transition: width 0.2s, background 0.2s;
+}
+.nav a:hover, .nav a.active { color: var(--text); }
+.nav a:hover::before, .nav a.active::before { width: 3.6rem; background: var(--green); }
+
+.contact { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: center; }
+.btn {
+  display: inline-flex; align-items: center; gap: 0.55rem;
+  background: var(--green); color: #000;
+  font-weight: 600; font-size: 0.95rem; text-decoration: none;
+  padding: 0.7rem 1.15rem; border-radius: 999px;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+.btn:hover { transform: translateY(-1px); box-shadow: 0 0 0 5px var(--green-dim); }
+.btn svg { width: 1.05rem; height: 1.05rem; }
+.where { color: var(--muted); font-size: 0.95rem; }
+
+/* ---------- main ---------- */
+main { padding-bottom: 4rem; }
+section { padding-top: 4.5rem; }
+section > h2 {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: -0.02em;
+  margin: 0 0 1.5rem;
+}
+.about p { margin: 0 0 1.1rem; color: var(--muted); max-width: 40rem; }
+.about strong { color: var(--text); font-weight: 600; }
+
+/* case studies */
+.case {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 1.6rem 1.4rem;
+  margin-bottom: 1.25rem;
+  background: rgba(12, 15, 13, 0.6);
+  transition: border-color 0.2s, background 0.2s;
+}
+.case:hover { border-color: rgba(43, 255, 136, 0.45); background: var(--surface); }
+.case h3 {
+  font-family: var(--display);
+  font-weight: 700; font-size: 1.45rem; line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.35rem;
+}
+.case .context { color: var(--muted); font-size: 0.92rem; margin: 0 0 0.9rem; }
+.case .summary { margin: 0 0 1rem; }
+.case ul { margin: 0 0 1.3rem; padding-left: 1.1rem; color: var(--muted); }
+.case li { margin-bottom: 0.45rem; }
+.case li::marker { color: var(--green); }
+.case ul.tags { margin: 0; padding-left: 0; }
+.case ul.tags li { margin: 0; color: var(--green); }
+.results {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 1rem; margin: 0 0 1.2rem; padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+}
+.results div { margin: 0; }
+.results dt {
+  font-family: var(--display); font-weight: 800;
+  font-size: 1.9rem; line-height: 1.05; letter-spacing: -0.03em;
+  color: var(--green);
+}
+.results dd { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.88rem; line-height: 1.4; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.45rem; list-style: none; margin: 0; padding: 0; }
+.tags li {
+  margin: 0;
+  font-size: 0.8rem; font-weight: 500;
+  color: var(--green); background: var(--green-dim);
+  padding: 0.2rem 0.7rem; border-radius: 999px;
+}
+
+/* experience */
+.job {
+  display: grid; gap: 0.3rem;
+  padding: 1.3rem 0;
+  border-top: 1px solid var(--line);
+}
+.job:last-child { border-bottom: 1px solid var(--line); }
+.job .when { color: var(--muted); font-size: 0.88rem; font-weight: 500; padding-top: 0.2rem; }
+.job h3 { margin: 0; font-size: 1.08rem; font-weight: 600; }
+.job h3 span { color: var(--green); font-weight: 500; }
+.job p { margin: 0.4rem 0 0.8rem; color: var(--muted); font-size: 0.98rem; max-width: 36rem; }
+
+/* companies */
+.companies {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  border-top: 1px solid var(--line); border-left: 1px solid var(--line);
+}
+.companies li {
+  border-right: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  padding: 1.15rem 1rem;
+  font-family: var(--display); font-weight: 700; font-size: 1.1rem; letter-spacing: -0.01em;
+}
+.companies li { display: flex; align-items: center; min-height: 5rem; }
+.companies img { max-height: 2.1rem; max-width: 100%; filter: brightness(0) invert(1); opacity: 0.8; transition: opacity 0.15s; }
+.companies li:hover img { opacity: 1; }
+.companies small { display: block; font-family: var(--body); font-weight: 400; font-size: 0.82rem; color: var(--muted); letter-spacing: 0; }
+
+/* education */
+.edu { display: grid; gap: 1.4rem; }
+.edu h3 { margin: 0; font-size: 1.05rem; font-weight: 600; }
+.edu p { margin: 0.15rem 0 0; color: var(--muted); font-size: 0.95rem; }
+
+footer { padding: 4rem 0 2.5rem; color: var(--muted); font-size: 0.85rem; max-width: 36rem; }
+footer a { color: var(--text); }
+
+/* ---------- desktop ---------- */
+@media (min-width: 1024px) {
+  .shell { display: grid; grid-template-columns: 5fr 7fr; gap: 4rem; padding: 0 3rem; }
+  .side {
+    position: sticky; top: 0; height: 100vh;
+    padding: 5.5rem 0 4rem;
+    display: flex; flex-direction: column;
+  }
+  .side h1 { font-size: clamp(3.4rem, 5.2vw, 4.8rem); }
+  .nav { display: block; }
+  .contact { margin-top: auto; }
+  main { padding-top: 1rem; }
+  section { padding-top: 5.5rem; }
+  section > h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .job { grid-template-columns: 9.5rem 1fr; gap: 1rem; }
+  .case { padding: 2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before { transition: none !important; }
+}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+
+<div class="shell">
+  <header class="side">
+    <h1><span>Grzegorz</span><span>Milcarz</span><span class="last">Dutkiewicz</span></h1>
+    <p class="role">Associate Technical Director at AKQA</p>
+    <p class="pitch">I take AI from prototype to production, and keep large digital programmes on time while it happens.</p>
+
+    <nav class="nav" aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#cases">Case studies</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#companies">Companies</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+    </nav>
+
+    <div class="contact">
+      <a class="btn" href="https://www.linkedin.com/in/grzegorzmilcarz/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.06c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.75V21h-4v-5.2c0-1.24-.02-2.84-1.83-2.84-1.83 0-2.11 1.35-2.11 2.75V21h-4V9.75z"/></svg>
+        Message me on LinkedIn
+      </a>
+      <span class="where">Copenhagen, Denmark</span>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>I’ve spent 14+ years moving from writing Android code to leading the programmes, teams and decisions behind large digital platforms. Today I’m an Associate Technical Director at AKQA in Copenhagen, where I own <strong>technical strategy, budgets and senior stakeholder relationships</strong> across several client accounts.</p>
+      <p>What I care about most is scope that fits the problem. Clients often arrive wanting the most ambitious build. My job is to find the version that ships on time, meets every real requirement and still leaves room to grow.</p>
+      <p>The same judgement shapes how I bring AI into teams. I treat it as <strong>a change in how people work</strong>, not a tool rollout, and I’ve driven that change with designers, project managers and strategists as well as engineers.</p>
+      <p>Before AKQA I spent seven years at Maersk, first owning a portfolio of 12+ mobile and web apps, later leading its move to a single Flutter codebase. Away from work I founded a company go-kart club that grew from 5 to 200+ members, and I build LEGO Technic F1 cars.</p>
+    </section>
+
+    <section id="cases">
+      <h2>Case studies</h2>
+
+      <article class="case">
+        <h3>Right-sizing an enterprise AI feature</h3>
+        <p class="context">AI trip planner for a major leisure destination app</p>
+        <p class="summary">The client wanted a bespoke Azure AI solution. I showed them a lighter path to production that met every requirement and kept the launch date.</p>
+        <ul>
+          <li>Turned an internal Dev Day prototype into a funded feature by building and presenting the business case to non-technical stakeholders.</li>
+          <li>Mapped requirements and complexity, then presented three options: the full bespoke Azure build and two leaner alternatives on Gemini through Firebase. Guided the client to Gemini for the beta while the Azure solution continued in the background.</li>
+          <li>Benchmarked a frontier model against a Flash-tier model, found no measurable accuracy difference, and closed the remaining quality gap with tighter guardrails and prompting.</li>
+        </ul>
+        <dl class="results">
+          <div><dt>0 days</dt><dd>slipped from the original timeline</dd></div>
+          <div><dt>4–5x</dt><dd>cost and latency penalty avoided</dd></div>
+          <div><dt>+17%</dt><dd>active users across the programme</dd></div>
+        </dl>
+        <ul class="tags"><li>Gemini</li><li>Firebase</li><li>Azure AI</li><li>Model evaluation</li><li>Business case</li></ul>
+      </article>
+
+      <article class="case">
+        <h3>Zero downtime through a 260% traffic surge</h3>
+        <p class="context">Website and mobile app for one of the world’s largest football clubs</p>
+        <p class="summary">On the night of a major European final, traffic surged 260%. Fans noticed nothing, which was the point.</p>
+        <ul>
+          <li>Architected the omni-channel platform for scale and resilience, with availability treated as a design constraint from the start.</li>
+          <li>Directed technical strategy for the website and the mobile app together, with user experience held to the same standard on both.</li>
+          <li>Ran the engagement in parallel with a second large programme, across two very differently structured account teams.</li>
+        </ul>
+        <dl class="results">
+          <div><dt>260%</dt><dd>traffic surge at peak</dd></div>
+          <div><dt>Zero</dt><dd>downtime or user-facing incidents</dd></div>
+        </dl>
+        <ul class="tags"><li>Platform architecture</li><li>Resilience</li><li>Web and mobile</li><li>Technical direction</li></ul>
+      </article>
+
+      <article class="case">
+        <h3>One operating model for 12+ apps</h3>
+        <p class="context">Mobile and web portfolio at a global logistics company</p>
+        <p class="summary">I took over a disconnected portfolio run by internal teams and outside vendors, each working their own way, and made it run as one.</p>
+        <ul>
+          <li>Led a team of 6 internal and external developers across the whole portfolio.</li>
+          <li>Defined shared standards for delivery, analytics, incident response and handover, and got vendors as well as internal teams to adopt them.</li>
+          <li>Owned stakeholder management and roadmap buy-in across 12+ concurrent app initiatives as Certified Scrum Product Owner.</li>
+        </ul>
+        <dl class="results">
+          <div><dt>12+</dt><dd>apps under one set of standards</dd></div>
+          <div><dt>4 years</dt><dd>the model stayed in place</dd></div>
+        </dl>
+        <ul class="tags"><li>Product lifecycle</li><li>Governance</li><li>Vendor management</li><li>ITIL</li><li>Scrum</li></ul>
+      </article>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <div class="when">Feb 2026 – Present</div>
+        <div>
+          <h3>Associate Technical Director <span>at AKQA</span></h3>
+          <p>I own technical strategy, budget and client leadership relationships across concurrent accounts. I roll out AI-assisted ways of working across engineering, design, project management and strategy, and coach account and delivery leads outside my reporting line.</p>
+          <ul class="tags"><li>Technical strategy</li><li>AI adoption</li><li>Stakeholder leadership</li></ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Jun 2025 – Jan 2026</div>
+        <div>
+          <h3>Head of Mobile <span>at AKQA</span></h3>
+          <p>I directed technical execution of a 12M DKK mobile transformation programme, controlling about 65% of the budget and delivering on time. I scaled the engineering team from 3 to 6 and set the architecture: modular, backend-for-frontend and offline-first.</p>
+          <ul class="tags"><li>Programme delivery</li><li>Team scaling</li><li>Mobile architecture</li></ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Jan 2025 – Jun 2025</div>
+        <div>
+          <h3>Mobile Developer Lead <span>at AKQA</span></h3>
+          <p>I led the mobile engineering workstream day to day and took over architecture and delivery decisions ahead of my promotion.</p>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Dec 2020 – May 2024</div>
+        <div>
+          <h3>Senior Mobile Engineer <span>at A.P. Moller - Maersk</span></h3>
+          <p>I led the migration of several apps from native and Ionic to one Flutter codebase, built the CI/CD pipelines, and added Grafana monitoring and alerting across the portfolio.</p>
+          <ul class="tags"><li>Flutter</li><li>CI/CD</li><li>Grafana</li></ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Apr 2017 – Dec 2020</div>
+        <div>
+          <h3>Application Manager, Mobile <span>at A.P. Moller - Maersk</span></h3>
+          <p>I owned the lifecycle of 12+ mobile and web apps and led a team of 6 developers, improving delivery speed while lowering cost.</p>
+          <ul class="tags"><li>Product ownership</li><li>Portfolio management</li></ul>
+        </div>
+      </div>
+
+      <div class="job">
+        <div class="when">Aug 2012 – Apr 2017</div>
+        <div>
+          <h3>Android Developer <span>at Vivino, Unwire and CellPoint Mobile</span></h3>
+          <p>I shipped consumer and transport apps, including in-app NPS tracking for an app with around 500,000 monthly users and three national ticketing products as the sole Android developer.</p>
+          <ul class="tags"><li>Android</li><li>Kotlin</li><li>Java</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="companies">
+      <h2>Companies I’ve worked with</h2>
+      <ul class="companies">
+        <li><img src="logos/akqa.svg" alt="AKQA" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img src="logos/psg.svg" alt="Paris Saint-Germain" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img src="logos/miral.svg" alt="Miral" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img src="logos/yas-island.svg" alt="Yas Island" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img src="logos/maersk.svg" alt="A.P. Moller - Maersk" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img src="logos/vivino.svg" alt="Vivino" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img src="logos/safe-pulsar.svg" alt="Safe Pulsar" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img src="logos/unwire.svg" alt="Unwire" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img src="logos/female-invest.svg" alt="Female Invest" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education and certifications</h2>
+      <div class="edu">
+        <div>
+          <h3>Master, Digital Media Engineering</h3>
+          <p>DTU, Technical University of Denmark, 2011 – 2014</p>
+        </div>
+        <div>
+          <h3>BSc, Telecommunication and Computer Science</h3>
+          <p>Lodz University of Technology, 2007 – 2011</p>
+        </div>
+        <div>
+          <h3>Certified Scrum Product Owner and ITIL</h3>
+          <p>Scrum Alliance, 2019, and AXELOS, 2017</p>
+        </div>
+        <div>
+          <h3>Languages</h3>
+          <p>Polish (native), English (professional), Danish (basic)</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>The fastest way to reach me is <a href="https://www.linkedin.com/in/grzegorzmilcarz/" target="_blank" rel="noopener">LinkedIn</a>. Layout inspired by Brittany Chiang’s portfolio.</p>
+    </footer>
+  </main>
+</div>
+
+<script>
+(function () {
+  // pointer glow
+  var root = document.documentElement;
+  if (window.matchMedia('(pointer: fine)').matches) {
+    window.addEventListener('pointermove', function (e) {
+      root.style.setProperty('--mx', e.clientX + 'px');
+      root.style.setProperty('--my', e.clientY + 'px');
+    }, { passive: true });
+  }
+  // highlight the section in view
+  var links = {};
+  document.querySelectorAll('.nav a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  if (!('IntersectionObserver' in window)) return;
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      Object.keys(links).forEach(function (id) { links[id].classList.toggle('active', id === en.target.id); });
+    });
+  }, { rootMargin: '-30% 0px -60% 0px' });
+  document.querySelectorAll('main section').forEach(function (s) { io.observe(s); });
+})();
+</script>
+</body>
+</html>
