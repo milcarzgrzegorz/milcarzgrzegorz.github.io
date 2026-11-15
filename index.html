@@ -184,6 +184,7 @@ section > h2 {
 }
 .companies li { display: flex; align-items: center; min-height: 5rem; }
 .companies img { max-height: 2.1rem; max-width: 100%; filter: brightness(0) invert(1); opacity: 0.8; transition: opacity 0.15s; }
+.companies img.keep { filter: none; }
 .companies li:hover img { opacity: 1; }
 .companies small { display: block; font-family: var(--body); font-weight: 400; font-size: 0.82rem; color: var(--muted); letter-spacing: 0; }
 
@@ -369,10 +370,10 @@ footer a { color: var(--text); }
       <h2>Companies I’ve worked with</h2>
       <ul class="companies">
         <li><img src="logos/akqa.svg" alt="AKQA" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
-        <li><img src="logos/psg.svg" alt="Paris Saint-Germain" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img class="keep" src="logos/psg.svg" alt="Paris Saint-Germain" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
         <li><img src="logos/miral.png" alt="Miral" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
         <li><img src="logos/yas-island.png" alt="Yas Island" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
-        <li><img src="logos/maersk.svg" alt="A.P. Moller - Maersk" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
+        <li><img class="keep" src="logos/maersk.svg" alt="A.P. Moller - Maersk" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
         <li><img src="logos/vivino.svg" alt="Vivino" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
         <li><img src="logos/safe-pulsar.svg" alt="Safe Pulsar" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
         <li><img src="logos/unwire.svg" alt="Unwire" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.alt))"></li>
