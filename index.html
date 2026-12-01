@@ -171,6 +171,19 @@ section > h2 {
 .job h3 span { color: var(--green); font-weight: 500; }
 .job p { margin: 0.4rem 0 0.8rem; color: var(--muted); font-size: 0.98rem; max-width: 36rem; }
 
+/* projects */
+.project .client { color: var(--muted); font-size: 0.88rem; margin: 0.15rem 0 0; }
+.project p.desc { margin: 0.5rem 0 0.8rem; }
+.project .foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
+.store {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  color: var(--text); font-size: 0.9rem; font-weight: 600;
+  text-decoration: none; border-bottom: 1px solid var(--green);
+  padding-bottom: 0.05rem; transition: color 0.15s;
+}
+.store:hover { color: var(--green); }
+.store svg { width: 0.85rem; height: 0.85rem; }
+
 /* companies */
 .companies {
   list-style: none; margin: 0; padding: 0;
@@ -232,6 +245,7 @@ footer a { color: var(--text); }
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#cases">Case studies</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#companies">Companies</a></li>
         <li><a href="#education">Education</a></li>
@@ -307,6 +321,118 @@ footer a { color: var(--text); }
         </dl>
         <ul class="tags"><li>Product lifecycle</li><li>Governance</li><li>Vendor management</li><li>ITIL</li><li>Scrum</li></ul>
       </article>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="job project">
+        <div class="when">2026 – Present</div>
+        <div>
+          <h3>PSG Official</h3>
+          <p class="client">Paris Saint-Germain, with AKQA</p>
+          <p class="desc">The club’s official app and website. I own the technical integration of the subscription platform, which stayed up through a 260% traffic surge on the night of the Champions League final.</p>
+          <div class="foot">
+            <a class="store" href="https://play.google.com/store/apps/details?id=fr.airweb.psg" target="_blank" rel="noopener" aria-label="PSG Official on Google Play">Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="store" href="https://apps.apple.com/app/id515968212" target="_blank" rel="noopener" aria-label="PSG Official on the App Store">App Store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <ul class="tags"><li>Technical direction</li><li>Subscriptions</li><li>Web and mobile</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="job project">
+        <div class="when">2025 – 2026</div>
+        <div>
+          <h3>Yas Island Mobile App</h3>
+          <p class="client">Miral Experiences, with AKQA</p>
+          <p class="desc">The destination app for Yas Island in Abu Dhabi. I set the mobile architecture and led delivery across eight product domains, including the PayFort payment integration and the AI Smart Planner.</p>
+          <div class="foot">
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.yas.app" target="_blank" rel="noopener" aria-label="Yas Island Mobile App on Google Play">Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="store" href="https://apps.apple.com/app/id1158907446" target="_blank" rel="noopener" aria-label="Yas Island Mobile App on the App Store">App Store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <ul class="tags"><li>Mobile architecture</li><li>Payments</li><li>AI trip planner</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="job project">
+        <div class="when">2017 – 2024</div>
+        <div>
+          <h3>Maersk App</h3>
+          <p class="client">A.P. Moller - Maersk</p>
+          <p class="desc">The customer supply chain app: search prices, make bookings and follow cargo worldwide with real-time status updates. I managed its lifecycle, then led its move to Flutter.</p>
+          <div class="foot">
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.maersk.trackandtrace.maerskline" target="_blank" rel="noopener" aria-label="Maersk App on Google Play">Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="store" href="https://apps.apple.com/app/id1163233195" target="_blank" rel="noopener" aria-label="Maersk App on the App Store">App Store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <ul class="tags"><li>Flutter</li><li>Supply chain visibility</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="job project">
+        <div class="when">2017 – 2024</div>
+        <div>
+          <h3>Equipment Interchange Report</h3>
+          <p class="client">A.P. Moller - Maersk</p>
+          <p class="desc">Lets repair vendors capture an interchange report while inspecting a container: details, damage photos, trucker details and signature, sent as a PDF. Migrated to the shared Flutter codebase.</p>
+          <div class="foot">
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.maersk.maerskline.eEIR" target="_blank" rel="noopener" aria-label="Equipment Interchange Report on Google Play">Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="store" href="https://apps.apple.com/app/id1491184196" target="_blank" rel="noopener" aria-label="Equipment Interchange Report on the App Store">App Store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <ul class="tags"><li>Flutter</li><li>Field operations</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="job project">
+        <div class="when">2017 – 2024</div>
+        <div>
+          <h3>EMR Smart Audit</h3>
+          <p class="client">A.P. Moller - Maersk</p>
+          <p class="desc">Container and depot audits in one place. Inspectors check containers and their repair orders to verify the validity, price and quality of the work. Migrated to the shared Flutter codebase.</p>
+          <div class="foot">
+            <ul class="tags"><li>Flutter</li><li>Audit</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="job project">
+        <div class="when">2017 – 2024</div>
+        <div>
+          <h3>M&amp;R Reefer Containers</h3>
+          <p class="client">A.P. Moller - Maersk</p>
+          <p class="desc">Maintenance and repair app for checking the health and repair needs of Maersk’s refrigerated containers. Part of the 12+ app portfolio I ran.</p>
+          <div class="foot">
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.maersk.maerskline.maerskmr" target="_blank" rel="noopener" aria-label="M&amp;R Reefer Containers on Google Play">Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="store" href="https://apps.apple.com/app/id1331949725" target="_blank" rel="noopener" aria-label="M&amp;R Reefer Containers on the App Store">App Store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <ul class="tags"><li>Portfolio management</li><li>Maintenance</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="job project">
+        <div class="when">2015 – 2017</div>
+        <div>
+          <h3>Vivino</h3>
+          <p class="client">Vivino</p>
+          <p class="desc">The consumer wine app, with around 500,000 monthly users at the time. I worked on the Android app and built its in-app NPS tracking.</p>
+          <div class="foot">
+            <a class="store" href="https://play.google.com/store/apps/details?id=vivino.web.app" target="_blank" rel="noopener" aria-label="Vivino on Google Play">Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="store" href="https://apps.apple.com/app/id414461255" target="_blank" rel="noopener" aria-label="Vivino on the App Store">App Store <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <ul class="tags"><li>Android</li><li>NPS tracking</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="job project">
+        <div class="when">2012 – 2015</div>
+        <div>
+          <h3>DSB Billet and DSB Wildcard</h3>
+          <p class="client">DSB, with CellPoint Mobile</p>
+          <p class="desc">Two national rail ticketing apps for Denmark’s state railway. I was the sole Android developer and also built the payment and retail SDKs underneath them.</p>
+          <div class="foot">
+            <ul class="tags"><li>Android</li><li>Mobile ticketing</li><li>SDKs</li></ul>
+          </div>
+        </div>
+      </div>
     </section>
 
     <section id="experience">
